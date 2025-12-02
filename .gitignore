@@ -1,0 +1,12 @@
+@"
+# Ignore trained model and virtual env
+bert_sentiment_model/
+venv/
+
+# Python caches and common big weights
+__pycache__/
+*.bin
+*.pt
+*.h5
+*.ckpt
+"@ > .gitignore
